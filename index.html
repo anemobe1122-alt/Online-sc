@@ -195,9 +195,86 @@ footer a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 
 /* Компактная кнопка входа */
-header .hr a.btn.ghost[href^="cabinet.html"]{padding:.55rem 1rem;background:#fff;color:#171717;border:1.5px solid #b9b9b9;border-radius:0;font-weight:700;box-shadow:none}
-header .hr a.btn.ghost[href^="cabinet.html"]:hover{background:#f4f4f4}
-@media(max-width:700px){header .hr a.btn.ghost[href^="cabinet.html"]{padding:.45rem .7rem}}
+header .hr a.btn.ghost[href^="login.html"]{padding:.55rem 1rem;background:#fff;color:#171717;border:1.5px solid #b9b9b9;border-radius:0;font-weight:700;box-shadow:none}
+header .hr a.btn.ghost[href^="login.html"]:hover{background:#f4f4f4}
+@media(max-width:700px){header .hr a.btn.ghost[href^="login.html"]{padding:.45rem .7rem}}
+
+/* Mobile layout */
+@media(max-width:60rem){
+ header{min-height:60px;padding:.5rem var(--pad)}
+ header .logo,header .hr,header .burger{position:relative;z-index:2}
+ .hr .btn.ghost[href^="login.html"]{display:inline-flex!important;min-height:42px;align-items:center}
+ nav{inset:0;max-height:100svh;overflow-y:auto;z-index:1;padding:5.5rem var(--pad) 2rem}
+ nav ul{gap:.9rem}
+ .hero{min-height:auto;padding:6.5rem 0 2.5rem}
+ .hero-sub{gap:1rem}
+ .pan{min-height:17rem;padding:1.25rem}
+ .tg{gap:1rem}
+ .tc{min-width:0}
+}
+@media(max-width:36rem){
+ html{scroll-padding-top:4rem}
+ .wrap{padding-inline:1rem}
+ header{gap:.45rem;padding:.45rem 1rem}
+ .logo{font-size:1.35rem}
+ .hr{gap:.4rem}
+ .hr .btn.ghost[href^="login.html"]{padding:.45rem .65rem;font-size:.82rem}
+ .burger{width:40px;height:40px}
+ .burger span{left:10px;right:10px}
+ .burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:22px}
+ .burger[aria-expanded=true] span:nth-child(1),.burger[aria-expanded=true] span:nth-child(2){top:18px}
+ .hero{padding:6.3rem 0 2rem}
+ .hero .big{font-size:clamp(3.1rem,17.5vw,5.6rem)}
+ .hero-sub{margin-top:1rem}
+ .hero-sub p{font-size:1rem;line-height:1.45}
+ .hero-cta{display:grid;grid-template-columns:1fr;gap:.65rem}
+ .hero-cta .btn{width:100%;min-height:46px;justify-content:center;padding:.7rem 1rem}
+ .s1{top:5.7rem;right:4%;font-size:.62rem;padding:.5rem .65rem}
+ .marq{margin:1.4rem -.6rem;padding:.65rem 0}
+ .marq span{padding:0 .8rem}
+ .sec{padding:3.5rem 0}
+ .sec h2{font-size:clamp(2rem,9.5vw,3.2rem);line-height:1.02}
+ .lead{font-size:.98rem}
+ .subj{gap:1rem;margin-top:1.8rem}
+ .row{gap:1rem}
+ .row .pan,.pan{min-height:16rem;padding:1rem}
+ .pan h3{font-size:clamp(1.55rem,7.5vw,2rem)}
+ .pan p{max-width:20rem;font-size:.95rem;line-height:1.45}
+ .pan .art{right:-.45rem;top:2.6rem;font-size:clamp(6rem,32vw,9rem)}
+ .pan .go{width:2.7rem;height:2.7rem}
+ .why-g{gap:1.5rem}
+ .why .lead{margin-top:.7rem}
+ .pre{margin-top:1rem;padding:1rem;min-height:0}
+ .rows li{padding:1rem .25rem;gap:.4rem}
+ .rows li:nth-child(even){padding-left:.25rem}
+ .rows strong{font-size:1.55rem}
+ .rows li span{font-size:.83rem}
+ .steps{margin-top:2.2rem}
+ .steps::before,.steps i{left:1.35rem}
+ .steps li,.steps li:nth-child(even){padding:0 0 2rem 4rem}
+ .steps li::before{width:2.8rem;height:2.8rem}
+ .steps h3{font-size:1.45rem}
+ .tg{grid-template-columns:1fr;margin-top:1.8rem;gap:2rem}
+ .tc:nth-child(n){margin:0;max-width:none;grid-column:auto}
+ .ph{aspect-ratio:4/3}
+ .tc h3{margin-top:1rem}
+ .cta{padding:4rem 0}
+ .cta h2{font-size:clamp(2.2rem,10vw,3.2rem)}
+ .cta p{margin:1rem auto 1.6rem}
+ .cta .btn{width:100%;max-width:22rem;justify-content:center;font-size:1rem;padding:.9rem 1rem}
+ footer{padding:3rem 0 1.25rem}
+ .fg{grid-template-columns:1fr;gap:1.5rem}
+ .fg>div:first-child{grid-column:auto}
+ footer .logo{font-size:4rem}
+ .fb{margin-top:2rem;flex-direction:column;gap:.4rem}
+}
+@media(max-width:22rem){
+ .hr .btn.ghost[href^="login.html"]{font-size:.75rem;padding:.4rem .5rem}
+ .hero .big{font-size:17vw}
+ .pan .more{gap:.5rem}
+ .pan p{font-size:.9rem}
+}
+
 </style>
 </head>
 <body>
