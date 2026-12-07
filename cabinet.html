@@ -493,6 +493,12 @@ html,body{background:var(--bg);color:var(--text)}
  shopTab.addEventListener('click',()=>showCourseTab('shop'));
  myTab.addEventListener('click',()=>showCourseTab('mine'));
  showCourseTab('shop');
+ const openCourseAfterLogin=new URLSearchParams(window.location.search).get('next')==='courses';
+ if(openCourseAfterLogin){
+  history.replaceState(null,'',location.pathname+'#/courses');
+  showPage('courses',false);
+ }
+
 
 
  // Require Telegram registration before showing the school dashboard.
@@ -531,6 +537,8 @@ html,body{background:var(--bg);color:var(--text)}
   openEntry();
  }
  closeEntry(); // Просмотр сайта и расписания открыт всем; Telegram-вход необязателен.
+ if(openCourseAfterLogin&&!sessionStorage.getItem(sessionKey))openEntry();
+ if(openCourseAfterLogin)showCourseTab('shop');
  const reopenEntryButton=document.getElementById('telegram-reopen');
  if(reopenEntryButton)reopenEntryButton.addEventListener('click',()=>{
   if(sessionStorage.getItem(sessionKey)){document.getElementById('telegram-logout').click();return;}
@@ -616,6 +624,7 @@ html,body{background:var(--bg);color:var(--text)}
     viewer=await api('session');
     renderAccount();
     closeEntry();
+    if(openCourseAfterLogin){showPage('courses',true);showCourseTab('shop');}
     await refreshSchedule();
     return;
    }
