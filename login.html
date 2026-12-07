@@ -362,6 +362,72 @@ body.dedicated-login .telegram-entry-overlay{display:flex!important;position:fix
 body.dedicated-login #telegram-entry-overlay[hidden],
 body.dedicated-login #telegram-entry-overlay:not(.is-open){display:flex!important}
 body.dedicated-login .telegram-entry-dialog{width:min(500px,100%);box-shadow:0 12px 40px rgba(37,18,95,.18)}
+
+/* Mobile layout */
+@media(max-width:760px){
+ body{overflow-x:hidden}
+ .app{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+ .sidebar{z-index:100;min-height:64px;padding:5px 4px calc(5px + env(safe-area-inset-bottom));background:#101a3c}
+ .sidenav{width:100%;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:1px}
+ .navitem{min-width:0;min-height:48px;justify-content:center;gap:2px;padding:4px 1px;font-size:clamp(9px,2.7vw,11px);line-height:1.1;white-space:nowrap}
+ .navicon{width:auto;font-size:17px}
+ .main-toolbar{padding:9px 12px 0}
+ .page{padding:10px 12px 28px}
+ .page-heading{gap:10px;margin-bottom:20px}
+ .page-heading h1,.calendar-heading h1{font-size:clamp(20px,5.8vw,25px)}
+ .home-clock{font-size:clamp(18px,5vw,23px)}
+ .home-course-grid,.course-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .home-course-card,.course-card{grid-template-columns:88px minmax(0,1fr);gap:10px;padding:10px;border-radius:12px}
+ .home-course-art,.course-art{min-height:104px}
+ .home-course-art::before,.course-art::before{font-size:32px}
+ .info-art::before,.info-course-art::before{font-size:25px}
+ .home-course-info h3,.course-info h3{font-size:15px;margin:7px 0 4px}
+ .home-course-info p,.course-info p{font-size:12px;line-height:1.4;margin-bottom:8px;overflow-wrap:anywhere}
+ .course-tags{gap:4px}
+ .course-tags span,.tag{font-size:10px;padding:3px 6px}
+ .course-meta{font-size:11px;gap:6px}
+ .course-link{padding-top:7px;font-size:12px}
+ .course-tabs{overflow-x:auto;overscroll-behavior-x:contain}
+ .course-tab{min-height:42px;padding:8px 11px;white-space:nowrap}
+ .course-foot{align-items:flex-start;flex-wrap:wrap;font-size:12px}
+ .calendar-top{align-items:stretch;gap:10px;margin:4px 0 14px}
+ .calendar-heading{justify-content:space-between;gap:8px}
+ .calendar-heading h1{font-size:20px}
+ .month-arrows button{width:40px;height:40px}
+ .calendar-actions{min-height:42px}
+ .calendar-mode{padding:8px 7px;font-size:12px}
+ .weekdays,.calendar-grid{gap:2px}
+ .weekdays span{font-size:10px;padding:4px 0}
+ .calendar-cell{min-width:0;min-height:68px;padding:3px;border-radius:6px;gap:2px}
+ .calendar-date{font-size:10px}
+ .calendar-event{font-size:8px;line-height:1.2;padding:2px;overflow-wrap:anywhere}
+ .calendar-note{font-size:12px}
+ .day-modal-card{padding:24px 18px}
+ .day-modal-card h2{font-size:19px}
+ .practice-panel,.admin-panel{padding:16px}
+ .account-panel{gap:12px;padding:16px}
+ .account-actions{gap:8px}
+ .primary-action,.secondary-action,.danger-action,.logout-action,.telegram-register-button,.telegram-verify-button{min-height:42px}
+ .admin-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+ .admin-row{gap:8px;padding:10px}
+ .admin-actions{width:100%}
+ .admin-actions button{min-height:40px}
+}
+@media(max-width:400px){
+ .sidebar{padding-inline:2px}
+ .navitem{font-size:9px}
+ .home-course-card,.course-card{grid-template-columns:76px minmax(0,1fr);gap:8px;padding:8px}
+ .home-course-art,.course-art{min-height:94px}
+ .home-course-info h3,.course-info h3{font-size:14px}
+ .calendar-cell{min-height:58px}
+ .calendar-event{font-size:7px}
+ .account-meta{gap:14px}
+}
+@media(hover:none){
+ .navitem:hover,.calendar-cell:hover{background:initial}
+ .navitem.active{background:#3157ff}
+}
+
 </style>
 </head>
 <body class="dedicated-login">
