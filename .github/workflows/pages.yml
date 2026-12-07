@@ -19,7 +19,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p dist
-          cp index.html cabinet.html dist/
+          cp index.html cabinet.html login.html dist/
           touch dist/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
