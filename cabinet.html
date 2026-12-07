@@ -323,16 +323,50 @@ html,body{background:var(--bg);color:var(--text)}
 :root[data-display-theme="dark"] .calendar-cell.today .calendar-date{color:#fff}
 :root[data-display-theme="dark"] .day-modal-card{background:var(--surface);color:var(--text)}
 
+
+/* Экран входа в стиле школы */
+.telegram-entry-overlay{background:#8b6cff;overflow:hidden}
+.entry-doodle-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;color:rgba(255,255,255,.55);font-size:clamp(3rem,8vw,7rem);font-weight:700}
+.entry-doodle-layer span{position:absolute;line-height:1}
+.entry-doodle-layer span:nth-child(1){left:8%;top:10%;transform:rotate(-12deg)}
+.entry-doodle-layer span:nth-child(2){left:29%;top:64%;transform:rotate(8deg)}
+.entry-doodle-layer span:nth-child(3){left:73%;top:12%;transform:rotate(14deg)}
+.entry-doodle-layer span:nth-child(4){left:86%;top:53%;transform:rotate(-8deg)}
+.entry-doodle-layer span:nth-child(5){left:10%;top:66%;transform:rotate(10deg)}
+.entry-doodle-layer span:nth-child(6){left:68%;top:72%;transform:rotate(-15deg)}
+.entry-doodle-layer span:nth-child(7){left:47%;top:8%;transform:rotate(18deg)}
+.entry-doodle-layer span:nth-child(8){left:88%;top:18%;transform:rotate(8deg)}
+.entry-doodle-layer span:nth-child(9){left:43%;top:78%;transform:rotate(-5deg)}
+.entry-doodle-layer span:nth-child(10){left:19%;top:34%;transform:rotate(12deg)}
+.telegram-entry-dialog{z-index:1;width:min(500px,100%);max-height:calc(100dvh - 40px);padding:34px 32px 30px;border:0;border-radius:0;background:#fff;color:#171717;text-align:left;box-shadow:0 12px 40px rgba(37,18,95,.18)}
+.entry-brand{margin-bottom:26px;font-size:16px;font-weight:900;letter-spacing:-.04em}
+.entry-brand span{color:#8b6cff}
+.telegram-entry-dialog h2{margin:0 24px 12px 0;font-size:24px;font-weight:800;letter-spacing:-.03em}
+.telegram-entry-dialog>p{max-width:none;margin:0 0 16px;color:#444;font-size:15px}
+.telegram-entry-dialog .telegram-register-button{margin-top:16px;border:0;border-radius:0;background:#7555f7;color:#fff;padding:15px 16px;font-weight:700}
+.telegram-entry-dialog .telegram-register-link{display:block;color:#6242e5}
+.telegram-entry-dialog .telegram-code-input{display:block;width:100%;border-radius:0}
+.telegram-entry-dialog .telegram-verify-button{display:block;width:100%;border:1px solid #7555f7;border-radius:0;color:#6242e5}
+.telegram-entry-dialog .telegram-auth-status{color:#494949}
+.telegram-entry-close{color:#666}
+.telegram-entry-note{margin-top:22px!important;padding-top:14px;border-top:1px solid #e6e3ee;color:#777!important;font-size:12px!important}
+@media(max-width:560px){
+ .telegram-entry-overlay{padding:14px}
+ .telegram-entry-dialog{padding:28px 22px 24px}
+ .entry-doodle-layer{font-size:3.2rem}
+}
 </style>
 </head>
 <body>
 <div id="telegram-entry-overlay" class="telegram-entry-overlay" hidden aria-hidden="true">
+ <div class="entry-doodle-layer" aria-hidden="true"><span>✳</span><span>∑</span><span>☼</span><span>π</span><span>◇</span><span>√</span><span>✦</span><span>∞</span><span>△</span><span>∫</span></div>
  <div class="telegram-entry-dialog" role="dialog" aria-modal="true" aria-labelledby="telegram-entry-title">
+  <div class="entry-brand">АНТИ<span>.</span></div>
   <button type="button" class="telegram-entry-close" id="telegram-entry-close" aria-label="Закрыть окно">×</button>
-  <h2 id="telegram-entry-title">Вход в аккаунт</h2>
-  <p>Зарегистрируйтесь через Telegram, чтобы пользоваться личным кабинетом онлайн-школы.</p>
+  <h2 id="telegram-entry-title">Вход в кабинет</h2>
+  <p>Продолжи через Telegram, чтобы перейти к своим курсам.</p>
   <div id="telegram-entry-controls"></div>
-  <p class="telegram-entry-note">Продолжая, вы соглашаетесь с обработкой данных, необходимых для регистрации.</p>
+  <p class="telegram-entry-note">После подтверждения откроется каталог курсов.</p>
  </div>
 </div>
 
@@ -379,10 +413,10 @@ html,body{background:var(--bg);color:var(--text)}
     </div>
     <div id="my-courses" class="my-courses-empty" role="tabpanel" aria-labelledby="my-courses-tab" hidden>
      <div class="my-courses-icon">◇</div><h2>Пока здесь пусто</h2><p>Записанные курсы появятся здесь после регистрации ученика.</p>
-     <button class="telegram-register-button" id="telegram-register" type="button">Зарегистрироваться через Telegram</button>
+     <button class="telegram-register-button" id="telegram-register" type="button">Продолжить через Telegram</button>
      <a class="telegram-register-link" id="telegram-open-bot" href="#" target="_blank" rel="noopener" hidden>Открыть @OnlineSchoolOgBot</a>
      <input class="telegram-code-input" id="telegram-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="Код из Telegram" aria-label="Код из Telegram" hidden>
-     <button class="telegram-verify-button" id="telegram-verify" type="button" hidden>Подтвердить и создать аккаунт</button>
+     <button class="telegram-verify-button" id="telegram-verify" type="button" hidden>Подтвердить и продолжить</button>
      <p class="telegram-auth-status" id="telegram-auth-status" role="status" aria-live="polite"></p>
     </div>
    </div>
