@@ -447,6 +447,14 @@ html,body{background:var(--bg);color:var(--text)}
 :root[data-display-theme="dark"] .calendar-heading h1,
 :root[data-display-theme="dark"] .home-courses-heading h2{color:var(--text)}
 
+
+/* Monochrome sun/moon theme control */
+.display-theme-toggle{width:44px;height:44px;min-width:44px;padding:0;display:grid;place-items:center;border-radius:10px}
+.display-theme-toggle .theme-icon{display:block;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.display-theme-toggle[data-icon="moon"] .icon-sun,
+.display-theme-toggle[data-icon="sun"] .icon-moon{display:none}
+@media(max-width:760px){.display-theme-toggle{width:42px;height:42px;min-width:42px}}
+
 </style>
 </head>
 <body>
@@ -475,7 +483,10 @@ html,body{background:var(--bg);color:var(--text)}
  </nav>
 </aside>
 <div class="main">
- <div class="main-toolbar"><button type="button" id="display-theme-toggle" class="display-theme-toggle" aria-label="Переключить тему оформления">🌙 Тёмная тема</button></div>
+ <div class="main-toolbar"><button type="button" id="display-theme-toggle" class="display-theme-toggle" aria-label="Включить тёмную тему">
+  <svg class="theme-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.4 8.4 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"/></svg>
+  <svg class="theme-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+ </button></div>
  <main>
 
   <section class="page" id="page-home" data-page="home">
@@ -582,7 +593,7 @@ html,body{background:var(--bg);color:var(--text)}
  const themeButton=document.getElementById('display-theme-toggle');
  function applyDisplayTheme(theme){
   document.documentElement.dataset.displayTheme=theme;
-  if(themeButton){const dark=theme==='dark';themeButton.textContent=dark?'☀️ Светлая тема':'🌙 Тёмная тема';themeButton.setAttribute('aria-label',dark?'Включить светлую тему':'Включить тёмную тему');}
+  if(themeButton){const dark=theme==='dark';themeButton.dataset.icon=dark?'sun':'moon';themeButton.setAttribute('aria-label',dark?'Включить светлую тему':'Включить тёмную тему');}
   try{localStorage.setItem('online-school-display-theme',theme);}catch(e){}
  }
  let savedDisplayTheme='light';
