@@ -289,6 +289,40 @@ html,body{background:var(--bg);color:var(--text)}
  .home-course-card,.course-card{box-shadow:2px 3px 0 #17254e}
 }
 
+
+/* Согласованная тёмная палитра для оформленного кабинета */
+:root[data-display-theme="dark"]{
+ --bg:#0b1022;--surface:#121a35;--surface2:#1b2648;--text:#eef2ff;--muted:#a9b5d8;
+ --line:#33436f;--accent:#7894ff;--accent-ink:#08112e;--accent-soft:#202d54;
+ --ok:#65d5ad;--bad:#ff8f9b;--grid:#27365f;color-scheme:dark;
+}
+:root[data-display-theme="dark"] html,
+:root[data-display-theme="dark"] body,
+:root[data-display-theme="dark"] .page{background:var(--bg);color:var(--text)}
+:root[data-display-theme="dark"] .sidebar{background:#080e20;color:var(--text)}
+:root[data-display-theme="dark"] .navitem{color:#a9b5d8}
+:root[data-display-theme="dark"] .navitem.active{background:#293b79;color:#fff}
+:root[data-display-theme="dark"] .display-theme-toggle,
+:root[data-display-theme="dark"] .telegram-reopen-button{background:#172344;color:#eef2ff;border-color:#6375ad;box-shadow:0 2px 0 #070c1b}
+:root[data-display-theme="dark"] .home-course-card,
+:root[data-display-theme="dark"] .course-card,
+:root[data-display-theme="dark"] .account-panel,
+:root[data-display-theme="dark"] .practice-panel,
+:root[data-display-theme="dark"] .admin-panel{background:var(--surface);border-color:#40527f;box-shadow:3px 4px 0 #070c1b}
+:root[data-display-theme="dark"] .home-course-art.math-art,
+:root[data-display-theme="dark"] .course-art.math-course-art{background-color:#684f12;border-color:#b59742;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px)}
+:root[data-display-theme="dark"] .home-course-art.info-art,
+:root[data-display-theme="dark"] .course-art.info-course-art{background-color:#075d4a;border-color:#299d7e;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px)}
+:root[data-display-theme="dark"] .home-course-art::before,
+:root[data-display-theme="dark"] .course-art::before{color:#f0f3ff}
+:root[data-display-theme="dark"] .course-tags span,
+:root[data-display-theme="dark"] .tag{background:#202c4c;color:#cbd5f4}
+:root[data-display-theme="dark"] .calendar-cell{background:var(--surface);border-color:var(--line)}
+:root[data-display-theme="dark"] .calendar-cell.empty{background:transparent}
+:root[data-display-theme="dark"] .calendar-cell.today{background:#293b79;color:#fff}
+:root[data-display-theme="dark"] .calendar-cell.today .calendar-date{color:#fff}
+:root[data-display-theme="dark"] .day-modal-card{background:var(--surface);color:var(--text)}
+
 </style>
 </head>
 <body>
