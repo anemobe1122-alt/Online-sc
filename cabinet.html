@@ -550,6 +550,28 @@ html,body{background:var(--bg);color:var(--text)}
  :root[data-display-theme="dark"] .course-card:active{box-shadow:2px 3px 0 #17254e}
 }
 
+
+/* Сильная 3D-тень карточек в тёмном режиме */
+:root[data-display-theme="dark"] .home-course-card,
+:root[data-display-theme="dark"] .course-card,
+:root[data-display-theme="dark"] .home-course-card:hover,
+:root[data-display-theme="dark"] .course-card:hover,
+:root[data-display-theme="dark"] .home-course-card:active,
+:root[data-display-theme="dark"] .course-card:active{
+ box-shadow:6px 7px 0 #27385f,0 12px 20px rgba(0,0,0,.22)!important;
+ transform:none!important;
+}
+@media(max-width:760px){
+ :root[data-display-theme="dark"] .home-course-card,
+ :root[data-display-theme="dark"] .course-card,
+ :root[data-display-theme="dark"] .home-course-card:hover,
+ :root[data-display-theme="dark"] .course-card:hover,
+ :root[data-display-theme="dark"] .home-course-card:active,
+ :root[data-display-theme="dark"] .course-card:active{
+  box-shadow:4px 5px 0 #27385f,0 9px 15px rgba(0,0,0,.22)!important;
+ }
+}
+
 </style>
 </head>
 <body>
