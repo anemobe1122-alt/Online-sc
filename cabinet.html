@@ -530,6 +530,26 @@ html,body{background:var(--bg);color:var(--text)}
  }
 }
 
+
+/* Exact same extrusion shadow in both themes */
+:root[data-display-theme="dark"] .home-course-card,
+:root[data-display-theme="dark"] .course-card,
+:root[data-display-theme="dark"] .home-course-card:hover,
+:root[data-display-theme="dark"] .course-card:hover,
+:root[data-display-theme="dark"] .home-course-card:active,
+:root[data-display-theme="dark"] .course-card:active{
+ box-shadow:3px 4px 0 #17254e;
+ transform:none;
+}
+@media(max-width:760px){
+ :root[data-display-theme="dark"] .home-course-card,
+ :root[data-display-theme="dark"] .course-card,
+ :root[data-display-theme="dark"] .home-course-card:hover,
+ :root[data-display-theme="dark"] .course-card:hover,
+ :root[data-display-theme="dark"] .home-course-card:active,
+ :root[data-display-theme="dark"] .course-card:active{box-shadow:2px 3px 0 #17254e}
+}
+
 </style>
 </head>
 <body>
