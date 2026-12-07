@@ -455,6 +455,27 @@ html,body{background:var(--bg);color:var(--text)}
 .display-theme-toggle[data-icon="sun"] .icon-moon{display:none}
 @media(max-width:760px){.display-theme-toggle{width:42px;height:42px;min-width:42px}}
 
+
+/* Объём карточек в тёмной теме — в тон ночной палитре */
+:root[data-display-theme="dark"] .home-course-card,
+:root[data-display-theme="dark"] .course-card{
+ border:2px solid #536796;
+ border-radius:13px;
+ box-shadow:5px 6px 0 #050817,0 8px 18px rgba(0,0,0,.2);
+}
+:root[data-display-theme="dark"] .home-course-art,
+:root[data-display-theme="dark"] .course-art{box-shadow:2px 3px 0 rgba(0,0,0,.42)}
+:root[data-display-theme="dark"] .home-course-art.math-art,
+:root[data-display-theme="dark"] .course-art.math-course-art{border-color:#d3ad3d}
+:root[data-display-theme="dark"] .home-course-art.info-art,
+:root[data-display-theme="dark"] .course-art.info-course-art{border-color:#2bb995}
+:root[data-display-theme="dark"] .course-tags span,
+:root[data-display-theme="dark"] .tag{box-shadow:0 2px 0 rgba(0,0,0,.22)}
+@media(max-width:760px){
+ :root[data-display-theme="dark"] .home-course-card,
+ :root[data-display-theme="dark"] .course-card{box-shadow:3px 4px 0 #050817,0 5px 12px rgba(0,0,0,.2)}
+}
+
 </style>
 </head>
 <body>
