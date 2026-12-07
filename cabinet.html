@@ -498,6 +498,21 @@ html,body{background:var(--bg);color:var(--text)}
  :root[data-display-theme="dark"] .course-card{box-shadow:0 0 0 1px rgba(145,170,225,.12),4px 5px 0 #3e568c,0 9px 16px rgba(0,0,0,.26)}
 }
 
+
+/* Толстая рамка и выраженная нижняя грань в тёмной теме */
+:root[data-display-theme="dark"] .home-course-card,
+:root[data-display-theme="dark"] .course-card{
+ border:3px solid #7188bc;
+ box-shadow:0 0 0 1px rgba(145,170,225,.12),0 8px 0 #465f99,0 12px 20px rgba(0,0,0,.24);
+}
+@media(max-width:760px){
+ :root[data-display-theme="dark"] .home-course-card,
+ :root[data-display-theme="dark"] .course-card{
+  border-width:3px;
+  box-shadow:0 0 0 1px rgba(145,170,225,.12),0 6px 0 #465f99,0 10px 16px rgba(0,0,0,.24);
+ }
+}
+
 </style>
 </head>
 <body>
