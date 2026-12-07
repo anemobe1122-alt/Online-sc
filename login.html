@@ -591,6 +591,26 @@ body.dedicated-login .telegram-entry-dialog{width:min(500px,100%);box-shadow:0 1
  .day-modal-card{border-radius:16px 16px 0 0}
 }
 
+
+/* Readable controls on the dedicated Telegram sign-in screen */
+.telegram-entry-dialog{border-radius:12px}
+.telegram-entry-dialog .telegram-code-input{
+ background:#fff!important;color:#171717!important;border:1.5px solid #7555f7;
+ color-scheme:light;letter-spacing:5px;font-weight:700;outline-offset:2px
+}
+.telegram-entry-dialog .telegram-code-input::placeholder{color:#85819a;opacity:1}
+.telegram-entry-dialog .telegram-verify-button{
+ background:#7555f7!important;color:#fff!important;border:1.5px solid #7555f7!important;
+ border-radius:0;font-weight:700;min-height:48px
+}
+.telegram-entry-dialog .telegram-verify-button:hover,
+.telegram-entry-dialog .telegram-register-button:hover{filter:brightness(.94)}
+.telegram-entry-dialog .telegram-auth-status{color:#3f3b4b}
+@media(max-width:560px){
+ .telegram-entry-dialog{border-radius:10px;padding:26px 20px 22px}
+ .telegram-entry-dialog .telegram-code-input{font-size:18px}
+}
+
 </style>
 </head>
 <body class="dedicated-login">
