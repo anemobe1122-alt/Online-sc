@@ -476,6 +476,28 @@ html,body{background:var(--bg);color:var(--text)}
  :root[data-display-theme="dark"] .course-card{box-shadow:3px 4px 0 #050817,0 5px 12px rgba(0,0,0,.2)}
 }
 
+
+/* Выраженная объёмная грань карточек в ночной теме */
+:root[data-display-theme="dark"] .home-course-card,
+:root[data-display-theme="dark"] .course-card{
+ border:2px solid #7188bc;
+ box-shadow:0 0 0 1px rgba(145,170,225,.12),6px 7px 0 #3e568c,0 12px 22px rgba(0,0,0,.26);
+}
+:root[data-display-theme="dark"] .home-course-card:hover,
+:root[data-display-theme="dark"] .course-card:hover{
+ transform:translateY(-2px);
+ box-shadow:0 0 0 1px rgba(145,170,225,.18),6px 10px 0 #3e568c,0 17px 26px rgba(0,0,0,.32);
+}
+:root[data-display-theme="dark"] .home-course-card:active,
+:root[data-display-theme="dark"] .course-card:active{
+ transform:translateY(1px);
+ box-shadow:0 0 0 1px rgba(145,170,225,.12),3px 4px 0 #3e568c,0 6px 12px rgba(0,0,0,.24);
+}
+@media(max-width:760px){
+ :root[data-display-theme="dark"] .home-course-card,
+ :root[data-display-theme="dark"] .course-card{box-shadow:0 0 0 1px rgba(145,170,225,.12),4px 5px 0 #3e568c,0 9px 16px rgba(0,0,0,.26)}
+}
+
 </style>
 </head>
 <body>
