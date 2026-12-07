@@ -193,6 +193,11 @@ footer a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--
   .s1{top:6.5rem;right:4%;font-size:.75rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* Компактная кнопка входа */
+header .hr a.btn.ghost[href^="cabinet.html"]{padding:.55rem 1rem;background:#fff;color:#171717;border:1.5px solid #b9b9b9;border-radius:0;font-weight:700;box-shadow:none}
+header .hr a.btn.ghost[href^="cabinet.html"]:hover{background:#f4f4f4}
+@media(max-width:700px){header .hr a.btn.ghost[href^="cabinet.html"]{padding:.45rem .7rem}}
 </style>
 </head>
 <body>
@@ -209,7 +214,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--
     </ul>
   </nav>
   <div class="hr">
-    <a class="btn ghost" href="cabinet.html?next=courses">Войти в кабинет</a>
+    <a class="btn ghost" href="cabinet.html?next=courses">Войти →</a>
     <a class="btn" href="#start">Начать обучение</a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span><span></span></button>
   </div>
