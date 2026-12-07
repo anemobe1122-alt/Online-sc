@@ -252,6 +252,43 @@ body.telegram-entry-open{overflow:hidden}
  .admin-row{flex-direction:column;align-items:flex-start}
 }
 
+
+/* Визуальный стиль кабинета по макету */
+:root{
+ --bg:#eef0ff;--surface:#fff;--surface2:#e8ebfb;--text:#111b3d;--muted:#586589;
+ --line:#b7c1e3;--accent:#3157ff;--accent-ink:#fff;--accent-soft:#e2e8ff;
+ --ok:#0ba77a;--bad:#d1495b;--grid:#dce2f7;
+ color-scheme:light;
+}
+html,body{background:var(--bg);color:var(--text)}
+.sidebar{background:#101a3c;color:#f4f6ff;border-right:0}
+.sidebrand{color:#fff}
+.mark{background:#ffc928;color:#14224c;border-radius:8px}
+.navitem{color:#b8c5ef}
+.navitem:hover{background:#1b2b5b;color:#fff}
+.navitem.active{background:#3157ff;color:#fff}
+.main-toolbar{max-width:none;padding-top:12px}
+.display-theme-toggle,.telegram-reopen-button{border:1.5px solid #17254e;border-radius:8px;background:#fff;color:#15234a;box-shadow:0 2px 0 #15234a}
+.page{background:var(--bg)}
+.page-heading h1,.calendar-heading h1{color:#101a3c;font-weight:800}
+.home-courses-heading h2{color:#101a3c;font-weight:800}
+.home-course-card,.course-card{background:#fff;border:2px solid #17254e;border-radius:13px;box-shadow:3px 4px 0 #17254e}
+.home-course-art,.course-art{border-radius:9px}
+.home-course-art.math-art,.course-art.math-course-art{background-color:#ffd34e;border:1.5px solid #17254e;background-image:linear-gradient(rgba(23,36,78,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(23,36,78,.11) 1px,transparent 1px)}
+.home-course-art.info-art,.course-art.info-course-art{background-color:#22c89b;border:1.5px solid #17254e;background-image:linear-gradient(rgba(23,36,78,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(23,36,78,.11) 1px,transparent 1px)}
+.home-course-art::before,.course-art::before{color:#101a3c}
+.course-tags span,.tag{background:#edf0fb;color:#21315f;border-radius:5px}
+.primary-action,.telegram-register-button{background:#3157ff;border-color:#17254e;box-shadow:2px 2px 0 #17254e}
+.calendar-cell{border-color:#ccd3eb}
+.calendar-cell.today{background:#3157ff;color:#fff}
+.calendar-cell.today .calendar-date{color:#fff}
+.account-panel,.practice-panel,.admin-panel{border:2px solid #17254e;box-shadow:3px 4px 0 #17254e}
+@media(max-width:760px){
+ .sidebar{background:#101a3c;border-top-color:#233766}
+ .navitem.active{background:#3157ff}
+ .home-course-card,.course-card{box-shadow:2px 3px 0 #17254e}
+}
+
 </style>
 </head>
 <body>
